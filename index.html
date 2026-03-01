@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>MINDMOSAIC — Rakshika Rana | Psychology Portfolio</title>
+  <meta name="description"
+    content="Explore the portfolio of Rakshika Rana — a BA Psychology student passionate about research, emotional well-being, and youth mental health advocacy." />
+  <meta name="keywords" content="psychology, portfolio, research, mental health, Rakshika Rana, MINDMOSAIC" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Cursor glow effect -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">MIND<span>MOSAIC</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Research</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#testimonials">Inspiration</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <!-- Particle canvas -->
+    <canvas class="hero-particles" id="heroParticles"></canvas>
+
+    <!-- Floating gradient shapes -->
+    <div class="hero-shape hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2"></div>
+    <div class="hero-shape hero-shape-3"></div>
+
+    <!-- Subtle brain-line deco SVGs -->
+    <svg class="hero-deco hero-deco-left" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M100 20 C60 20, 20 60, 20 100 C20 140, 60 180, 100 180 C140 180, 160 140, 140 120 C120 100, 80 110, 80 80 C80 50, 120 40, 100 20Z"
+        fill="none" stroke="#9B7EC8" stroke-width="1.5" />
+      <path d="M100 60 Q90 80, 100 100 Q110 120, 100 140" fill="none" stroke="#9B7EC8" stroke-width="1" />
+      <path d="M80 80 Q100 90, 120 80" fill="none" stroke="#9B7EC8" stroke-width="1" />
+    </svg>
+    <svg class="hero-deco hero-deco-right" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="70" fill="none" stroke="#A3BFA0" stroke-width="1" stroke-dasharray="8 6" />
+      <path d="M60 80 Q100 40, 140 80 Q160 120, 100 140 Q40 120, 60 80Z" fill="none" stroke="#C9B8DB"
+        stroke-width="1.2" />
+    </svg>
+
+    <!-- Hero image -->
+    <div class="hero-image-wrapper">
+      <img src="images/hero-bg.png" alt="Psychology mind illustration" class="hero-image" />
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">✨ Psychology Portfolio</div>
+      <h1>Exploring the <span>Science</span> of the Mind</h1>
+      <p class="hero-tagline" id="heroTagline"></p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+          View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg>
+          Contact Me
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ========== STATS SECTION ========== -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Research Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="6">0</span>
+          <span class="stat-label">Core Skills</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="100" data-suffix="+">0</span>
+          <span class="stat-label">Hours of Research</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="2026">0</span>
+          <span class="stat-label">Class of</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <p class="section-subtitle reveal">A glimpse into who I am and what drives my curiosity.</p>
+
+      <div class="about-grid reveal">
+        <!-- Profile image -->
+        <div class="about-image-wrapper">
+          <div class="about-image-ring"></div>
+          <div class="about-image-glow"></div>
+          <img src="images/profile.jpg" alt="Rakshika Rana — Profile" class="about-image" id="profileImage" />
+        </div>
+
+        <!-- About text -->
+        <div class="about-text">
+          <div class="about-label">Who I Am</div>
+          <h2>Hi, I'm <span style="color:var(--accent)">Rakshika Rana</span></h2>
+          <p>
+            I am a dedicated BA Psychology student with a deep fascination for understanding human
+            behaviour, emotion, and cognition. My academic journey is fuelled by curiosity and a
+            genuine desire to contribute to the well-being of individuals and communities.
+          </p>
+          <p>
+            My research interests lie at the intersection of <strong>psychological research</strong>,
+            <strong>emotional well-being</strong>, <strong>social psychology</strong>, and
+            <strong>youth mental health</strong>. I believe that evidence-based insights have the
+            power to transform lives, and I'm committed to being a part of that change.
+          </p>
+
+          <div class="about-tags">
+            <span class="about-tag">🧠 Psychological Research</span>
+            <span class="about-tag">💜 Emotional Well-being</span>
+            <span class="about-tag">🤝 Social Psychology</span>
+            <span class="about-tag">🌱 Youth Mental Health</span>
+          </div>
+
+          <a href="#" class="btn btn-primary" aria-label="Download CV">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESEARCH & PROJECTS SECTION ========== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Research & Projects</h2>
+      <p class="section-subtitle reveal">Selected academic research exploring the complexities of the human mind.</p>
+
+      <div class="projects-grid">
+        <!-- Card 1 -->
+        <article class="project-card reveal">
+          <div class="project-card-image">
+            <img src="images/research-fomo.png" alt="FOMO Research Illustration" loading="lazy" />
+            <div class="project-card-overlay">
+              <span class="project-number">01</span>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <h3>Fear of Missing Out and Self-Worth Among Students</h3>
+            <p>
+              Examined the relationship between Fear of Missing Out (FOMO) and perceived
+              self-worth in college students, exploring how digital-age anxieties shape
+              self-perception and emotional resilience.
+            </p>
+            <div class="project-tools">
+              <span>Google Forms</span>
+              <span>SPSS</span>
+              <span>Regression Analysis</span>
+            </div>
+            <a href="#" class="btn btn-outline">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card reveal">
+          <div class="project-card-image">
+            <img src="images/research-rejection.png" alt="Rejection Sensitivity Research Illustration" loading="lazy" />
+            <div class="project-card-overlay">
+              <span class="project-number">02</span>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <h3>Rejection Sensitivity and Emotional Distress</h3>
+            <p>
+              Investigated how heightened rejection sensitivity contributes to emotional
+              distress, focusing on interpersonal dynamics and psychological coping
+              mechanisms among young adults.
+            </p>
+            <div class="project-tools">
+              <span>Standardized Psychological Scales</span>
+            </div>
+            <a href="#" class="btn btn-outline">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card reveal">
+          <div class="project-card-image">
+            <img src="images/research-social-media.png" alt="Social Media Anxiety Research Illustration"
+              loading="lazy" />
+            <div class="project-card-overlay">
+              <span class="project-number">03</span>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <h3>Problematic Social Media Use and Anxiety</h3>
+            <p>
+              Analysed the correlation between problematic social media usage patterns
+              and anxiety levels, shedding light on the mental health implications of
+              excessive digital engagement.
+            </p>
+            <div class="project-tools">
+              <span>Survey Research</span>
+              <span>Correlation Analysis</span>
+            </div>
+            <a href="#" class="btn btn-outline">Read More →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-subtitle reveal">Core competencies that power my academic and research journey.</p>
+
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="skill-item reveal">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </div>
+          <h4>Research Methodology</h4>
+          <p class="skill-desc">Designing and executing rigorous research studies</p>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-item reveal">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10" />
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <line x1="6" y1="20" x2="6" y2="14" />
+            </svg>
+          </div>
+          <h4>Data Analysis (SPSS)</h4>
+          <p class="skill-desc">Statistical analysis and data interpretation</p>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-item reveal">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
+          </div>
+          <h4>Psychological Testing</h4>
+          <p class="skill-desc">Administering and interpreting standardized scales</p>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="skill-item reveal">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z" />
+            </svg>
+          </div>
+          <h4>Academic Writing</h4>
+          <p class="skill-desc">Crafting compelling research papers and reports</p>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="skill-item reveal">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </div>
+          <h4>Literature Review</h4>
+          <p class="skill-desc">Comprehensive analysis of existing research</p>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="skill-item reveal">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <h4>Public Speaking</h4>
+          <p class="skill-desc">Presenting research findings with confidence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INSPIRATION / TESTIMONIALS SECTION ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title reveal">Words That Inspire Me</h2>
+      <p class="section-subtitle reveal">Quotes from visionary psychologists that guide my journey.</p>
+
+      <div class="testimonials-slider" id="quoteSlider">
+        <div class="quote-card active">
+          <div class="quote-mark">"</div>
+          <blockquote>The good life is a process, not a state of being. It is a direction, not a destination.
+          </blockquote>
+          <cite>— Carl Rogers</cite>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">"</div>
+          <blockquote>What a man can be, he must be. This need we call self-actualization.</blockquote>
+          <cite>— Abraham Maslow</cite>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">"</div>
+          <blockquote>Between stimulus and response there is a space. In that space is our power to choose our response.
+          </blockquote>
+          <cite>— Viktor Frankl</cite>
+        </div>
+      </div>
+
+      <div class="quote-dots" id="quoteDots">
+        <button class="quote-dot active" data-index="0" aria-label="Quote 1"></button>
+        <button class="quote-dot" data-index="1" aria-label="Quote 2"></button>
+        <button class="quote-dot" data-index="2" aria-label="Quote 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get in Touch</h2>
+      <p class="section-subtitle reveal">Open to research collaborations, academic opportunities, and meaningful
+        conversations.</p>
+
+      <div class="contact-grid reveal">
+        <!-- Info column -->
+        <div class="contact-info">
+          <h3>Let's connect & collaborate</h3>
+          <p>
+            Whether you'd like to discuss research ideas, explore internship opportunities,
+            or simply talk about psychology — I'd love to hear from you. Let's create
+            something meaningful together.
+          </p>
+
+          <div class="contact-links">
+            <!-- LinkedIn -->
+            <a href="#" class="contact-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              LinkedIn
+            </a>
+            <!-- Email -->
+            <a href="mailto:rakshika@example.com" class="contact-link" aria-label="Email">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              Email
+            </a>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+            <p class="form-error" id="nameError">Please enter your name.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <p class="form-error" id="emailError">Please enter a valid email address.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            <p class="form-error" id="messageError">Please enter a message.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Send Message
+          </button>
+          <div class="form-success" id="formSuccess">Thank you! Your message has been sent. ✨</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS SECTION ========== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2 class="section-title reveal">What People Say</h2>
+      <p class="section-subtitle reveal">Kind words from peers, mentors, and collaborators.</p>
+
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "Rakshika's dedication to psychological research is truly inspiring. Her ability to
+            connect theory with real-world applications makes her an exceptional researcher and
+            a wonderful collaborator."
+          </p>
+          <div class="review-author">
+            <div class="review-avatar">PS</div>
+            <div>
+              <h4>Prof. Sharma</h4>
+              <span>Research Mentor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "Working with Rakshika on the FOMO study was an excellent experience. Her meticulous
+            approach to data analysis and her passion for mental health research are truly commendable."
+          </p>
+          <div class="review-author">
+            <div class="review-avatar">AG</div>
+            <div>
+              <h4>Ananya Gupta</h4>
+              <span>Research Partner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "Rakshika has an incredible ability to present complex psychological concepts in an
+            accessible and engaging manner. Her public speaking and academic writing skills
+            set her apart from her peers."
+          </p>
+          <div class="review-author">
+            <div class="review-avatar">DK</div>
+            <div>
+              <h4>Dr. Kapoor</h4>
+              <span>Faculty Advisor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <a href="#hero" class="footer-logo">MIND<span>MOSAIC</span></a>
+      <p class="footer-quote">"The mind is not a vessel to be filled, but a fire to be kindled."</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 MINDMOSAIC &nbsp;|&nbsp; Rakshika Rana</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
